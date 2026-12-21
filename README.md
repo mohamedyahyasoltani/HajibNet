@@ -23,9 +23,9 @@ HajibNet uses Android’s `VpnService` to create a local VPN. Only the apps you 
 
 Requires Android 7.0 or later.
 
-## Build from source
+## AI Disclosure
 
-Open the project in Android Studio, let Gradle sync, then press **Run**.
+Built with help from Claude, i only build it in Android studio.
 
 ## Limitations
 
